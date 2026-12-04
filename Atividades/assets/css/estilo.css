@@ -1,0 +1,80 @@
+
+/* estilo geral da página */
+body {
+    background-color: #EFF6FC;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* cabeçalho */
+#cabecalho {
+    background-color: #B9D8F0;
+    color: #17365D;
+    text-align: center;
+    padding: 20px;
+}   
+
+/* seções da página */
+.secao {
+    background-color: white;
+    width: 85%;
+    padding: 20px;
+}
+
+/* titulos */
+h2 {
+    color: #245B8F;
+}
+
+h3 {
+    color: #3976A8;
+}
+
+
+/* tabelas */
+table {
+    width: 50%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #B9D8F0;
+    color: #17365D;
+}
+
+th, td {
+    border: 1px solid #A9C7DF;
+    padding: 10px;
+    text-align: center;
+}
+
+/* formulario */
+form {
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+
+
+/* opção de receber promoções */
+.opcao {
+    margin-top: 15px;
+}
+
+.opcao input {
+    width: auto;
+}
+
+/* rodapé */
+#rodape {
+    background-color: #B9D8F0;
+    color: #17365D;
+    text-align: center;
+    padding: 15px;
+}
